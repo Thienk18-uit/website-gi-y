@@ -1,1 +1,14 @@
-# website-gi-y
+# 🛍️ ShoeStore - Website Bán Giày Trực Tuyến
+Dự án xây dựng một website thương mại điện tử bán giày với các chức năng cơ bản:
+- 👟 Quản lý sản phẩm, danh mục, hình ảnh và biến thể (size, màu)
+- 🛒 Giỏ hàng, thêm/xóa/sửa số lượng sản phẩm
+- 💳 Quản lý đơn hàng, thanh toán (COD, BANK, BALANCE)
+- 🎟️ Hỗ trợ mã giảm giá (Coupons)
+- 👤 Quản lý tài khoản người dùng (đăng ký, đăng nhập, phân quyền admin/user)
+- 📩 Liên hệ qua form hỗ trợ khách hàng
+- 📊 Thống kê và quản lý trong giao diện quản trị
+## Công nghệ sử dụng
+- **Backend:** PHP (thuần)
+- **Frontend:** HTML, CSS, Bootstrap 5, JavaScript, jQuery, AJAX
+- **Database:** MySQL
+- **Other:** Responsive Design, Utility Classes của Bootstrap
